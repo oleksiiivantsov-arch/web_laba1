@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Варіант 4 - HTML Завдання</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+        }
+        section {
+            margin-bottom: 40px;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 20px;
+        }
+        h2 {
+            color: #2c3e50;
+        }
+        /* Стилі для таблиці (щоб виглядала як періодична система) */
+        table {
+            border-collapse: collapse;
+        }
+        td, th {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+            width: 50px;
+        }
+        .element-symbol {
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+
+    <section>
+        <h2>1. Оформлений текст</h2>
+        <p>
+            <strong>Загальна кількість перестановок з <i>n</i> елементів дорівнює добутку всіх цілих чисел від 1 до <i>n</i>:</strong>
+            <br>
+            P<sub>n</sub> = 1 &#9679; 2 &#9679; 3 &#9679; ... &#9679; (n-2) &#9679; (n-1) &#9679; n.
+        </p>
+    </section>
+
+    <section>
+        <h2>2. Список дисциплін 3-го курсу (Список визначень)</h2>
+        <dl>
+            <dt>Веб-технології та веб-дизайн</dt>
+            <dd>Дисципліна, що вивчає створення сайтів, HTML, CSS та JavaScript.</dd>
+
+            <dt>Бази даних</dt>
+            <dd>Курс про проектування баз даних та мову запитів SQL.</dd>
+
+            <dt>Операційні системи</dt>
+            <dd>Вивчення архітектури ОС, управління процесами та пам'яттю.</dd>
+
+            <dt>Комп'ютерні мережі</dt>
+            <dd>Основи побудови мереж, протоколи TCP/IP та мережева безпека.</dd>
+        </dl>
+    </section>
+
+    <section>
+        <h2>3. Періодична система (Фрагмент)</h2>
+        <table>
+            <tr>
+                <td>1<br><span class="element-symbol">H</span></td>
+                <td colspan="6" style="border: none;"></td> <td>2<br><span class="element-symbol">He</span></td>
+            </tr>
+            <tr>
+                <td>3<br><span class="element-symbol">Li</span></td>
+                <td>4<br><span class="element-symbol">Be</span></td>
+                <td>5<br><span class="element-symbol">B</span></td>
+                <td>6<br><span class="element-symbol">C</span></td>
+                <td>7<br><span class="element-symbol">N</span></td>
+                <td>8<br><span class="element-symbol">O</span></td>
+                <td>9<br><span class="element-symbol">F</span></td>
+                <td>10<br><span class="element-symbol">Ne</span></td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>4. Форма для введення інформації про комплектуючі ПК</h2>
+        <form action="#" method="post">
+            <label for="cpu">Процесор (CPU):</label><br>
+            <input type="text" id="cpu" name="cpu" placeholder="Наприклад, Intel Core i5"><br><br>
+
+            <label for="ram">Обсяг пам'яті (RAM):</label><br>
+            <select id="ram" name="ram">
+                <option value="4">4 GB</option>
+                <option value="8">8 GB</option>
+                <option value="16">16 GB</option>
+                <option value="32">32 GB</option>
+            </select><br><br>
+
+            <label for="gpu">Відеокарта (GPU):</label><br>
+            <input type="text" id="gpu" name="gpu" placeholder="Наприклад, Nvidia RTX 3060"><br><br>
+
+            <label for="storage">Тип накопичувача:</label><br>
+            <input type="radio" id="hdd" name="storage" value="HDD">
+            <label for="hdd">HDD</label>
+            <input type="radio" id="ssd" name="storage" value="SSD">
+            <label for="ssd">SSD</label><br><br>
+
+            <input type="submit" value="Зберегти конфігурацію">
+        </form>
+    </section>
+
+    <section>
+        <h2>5. Карта зображень</h2>
+        <p>Клікніть на відповідну частину зображення (ліворуч, центр, праворуч):</p>
+        
+        <img src="https://nure.ua/wp-content/uploads/057a2679735a7d07d437e95ef0eb481f.jpg" usemap="#university_map" alt="Навігація по університету" style="border: 2px solid #333;">
+
+        <map name="university_map">
+            <area shape="rect" coords="0,0,100,100" href="https://nure.ua" alt="Сайт університету" title="Сайт університету">
+            
+            <area shape="rect" coords="100,0,200,100" href="https://cist.nure.ua/ias/app/tt/f?p=778:201:162173661377772:::201:P201_FIRST_DATE,P201_LAST_DATE,P201_GROUP,P201_POTOK:01.09.2025,31.01.2026,11412381,0:" alt="Сайт кафедри" title="Сайт кафедри">
+            
+            <area shape="rect" coords="200,0,300,100" href="https://nure.ua/en/faculty/faculty-of-computer-engineering-and-control" alt="Розклад" title="Розклад занять">
+        </map>
+    </section>
+
+</body>
+</html>
